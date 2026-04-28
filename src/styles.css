@@ -1,0 +1,103 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+@import 'tailwindcss';
+
+/* Custom Material Theme Enhancements */
+:root {
+  --primary: #3f51b5;
+  --primary-light: #5e7ce5;
+  --primary-dark: #3949a3;
+  --accent: #ff4081;
+  --accent-light: #ff6fa3;
+  --accent-dark: #e6005c;
+  --warn: #f44336;
+  --success: #4caf50;
+  --info: #2196f3;
+}
+
+/* Light theme */
+body {
+  background-color: #fafafa;
+  color: #333;
+}
+
+/* Dark theme */
+body.dark-theme {
+  background-color: #121212;
+  color: #fff;
+}
+
+/* Enhanced Button Styling */
+.mat-mdc-button,
+.mat-mdc-raised-button,
+.mat-mdc-flat-button,
+.mat-mdc-stroked-button {
+  font-weight: 500;
+  letter-spacing: 0.25px;
+  text-transform: uppercase;
+  border-radius: 4px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Button hover effects */
+.mat-mdc-button:hover:not(:disabled),
+.mat-mdc-raised-button:hover:not(:disabled),
+.mat-mdc-flat-button:hover:not(:disabled),
+.mat-mdc-stroked-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Primary button */
+.mat-mdc-button[color="primary"],
+.mat-mdc-raised-button[color="primary"],
+.mat-mdc-flat-button[color="primary"],
+.mat-mdc-stroked-button[color="primary"] {
+  color: var(--primary);
+}
+
+/* Accent button */
+.mat-mdc-button[color="accent"],
+.mat-mdc-raised-button[color="accent"],
+.mat-mdc-flat-button[color="accent"],
+.mat-mdc-stroked-button[color="accent"] {
+  color: var(--accent);
+}
+
+/* Warn button */
+.mat-mdc-button[color="warn"],
+.mat-mdc-raised-button[color="warn"],
+.mat-mdc-flat-button[color="warn"],
+.mat-mdc-stroked-button[color="warn"] {
+  color: var(--warn);
+}
+
+/* Toolbar styling */
+.mat-toolbar {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Dark theme toolbar */
+.dark-theme .mat-toolbar {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+/* Material List styling */
+.mat-mdc-list {
+  padding: 0;
+}
+
+.mat-mdc-list-item {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.dark-theme .mat-mdc-list-item {
+  border-bottom: 1px solid #424242;
+}
+
+/* Form field styling */
+.mat-mdc-form-field {
+  width: 100%;
+}
